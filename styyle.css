@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: slategray;
+}
+form{
+    width: 50%;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 150px;
+    padding: 10px;
+    border-radius: 10px;
+}
+form .frist{
+    display: flex;
+    align-items: center;
+    gap: 40PX;
+    flex: 1;
+    padding-top: 15px;
+
+
+}
+label{
+    color: wheat;
+    font-size: 25px;
+    padding-top: 15px;
+}
+input{
+    width: 100%;
+}
+.frist .inputt{
+    display: block;
+    flex: 1;
+}
+.frist .inputt input{
+      display: flex;
+    align-items: center;
+    flex: 1;
+    flex-grow: inherit;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+.frist .input-2 input{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+.frist .input-2{
+    width: 100%;
+    display: block;
+    flex: 1;
+}
+input::placeholder{
+    font-size: 20px;
+}
+.second .inputt{
+    display: block;
+    flex: 1;
+}
+form .second{
+    display: flex;
+    align-items: center;
+    gap: 40PX;
+    flex: 1;
+    padding-top: 15px;
+
+
+}
+.second .inputtt input{
+      display: flex;
+    align-items: center;
+    flex: 1;
+    flex-grow: inherit;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+ .input-3 input{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+.second .input-3{
+    width: 100%;
+    display: block;
+    flex: 1;
+}
+.second .inputtt{
+    width: 100%;
+    display: block;
+    flex: 1;
+}
+.third .inputttt{
+    display: block;
+    flex: 1;
+}
+.third .input-4{
+    width: 100%;
+    display: block;
+    flex: 1;
+}
+.input-4 input{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+.third .inputttt input{
+      display: flex;
+    align-items: center;
+    flex: 1;
+    flex-grow: inherit;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+}
+form .third{
+    display: flex;
+    align-items: center;
+    gap: 40PX;
+    flex: 1;
+    padding-top: 15px;
+}
+.btn{
+     display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 2px solid gray;
+    margin-top: 15px;
+    margin-left: 43%; 
+    margin-top: 10%;   
+    width: 15%;
+    text-align: center;
+}
+.btn button{
+    text-align: center;
+    width: 100%;
+    border: none;
+    background: none;
+    font-size: large;
+    cursor: pointer;
+}
+.btn:hover{
+    cursor: pointer;
+    background:gray;
+    color: white;
+}
+button:hover{
+    color: white;
+}
